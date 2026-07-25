@@ -26,7 +26,7 @@
 - 🧠 Jarvis Personal AI Assistant
 - 📊 AI Dashboard & Analytics Platform
 - 🌐 Full Stack MERN Applications
-
+- 🔗💥 Multi-stage-vulnerability-chain-exploitation-system
 ---
 
 ## 🌱 Currently Learning
